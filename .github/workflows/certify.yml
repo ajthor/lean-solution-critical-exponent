@@ -5,9 +5,9 @@ on: workflow_dispatch
 jobs:
   certify:
     # Works once the registry is online. Until then it stops when it asks for the problem.
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@11d40285d702c90f715b62b406454239335a46d1
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@7a6177090f7e225acd845aba2a8aa9a101121e35
     permissions:
       contents: read
       id-token: write
     with:
-      problem: CTRL-0003/v3/AtMostThree
+      problem: 2612.00003v3/AtMostThree

@@ -1,6 +1,6 @@
 # The critical exponent is at most 3 when the gain is unknown
 
-A Lean proof of the part `AtMostThree` of problem CTRL-0003/v3 in the control problems registry.
+A Lean proof of the part `AtMostThree` of problem ctrl:2612.00003v3 in the control problems registry.
 
 - [SOLUTION_AtMostThree.md](SOLUTION_AtMostThree.md) explains the proof.
 - [Solution.lean](Solution.lean) holds the final theorem, `solution_AtMostThree`.
