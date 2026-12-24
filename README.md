@@ -10,6 +10,4 @@ A Lean proof of the part `AtMostThree` of problem ctrl:2612.00003v3 in the contr
 
 `Problem.lean` comes from the registry and is not kept here.
 
-The registry is not online yet, so the certify workflow cannot finish. The proof has passed the
-[checker](https://github.com/ajthor/lean-controls-checker) on a local copy of the registry only. No
-license has been chosen.
+The workflow reports to a test site for now, whose records may be removed. No license has been chosen.
