@@ -4,9 +4,9 @@ on: workflow_dispatch
 
 jobs:
   certify:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@6ba74538ec19cbbf372fcdadc06a269eedd48031
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@e0918cddbd0a8d3867a8bf178859f704bbd3e1b9
     permissions:
       contents: read
       id-token: write
     with:
-      problem: 2612.00003v3/AtMostThree
+      problem: 2612.00003v4

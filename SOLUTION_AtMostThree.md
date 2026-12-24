@@ -11,8 +11,8 @@ steps:
   - solution_AtMostThree
 ---
 
-The answer is yes. For the plant $y_{t+1} = \theta |y_t|^3 + b u_t + v_{t+1}$ with unknown
-$\theta$ and unknown $b \neq 0$, no update scheme keeps the output bounded.
+This supplemental result concerns v3, with $d=N=1$ and $\eta>0$. For the plant $y_{t+1} = \theta |y_t|^3 + b u_t + v_{t+1}$ with unknown
+$\theta$ and unknown $b \neq 0$, no update scheme keeps the output bounded for all allowed parameters and disturbances.
 
 ## Idea of the proof
 
