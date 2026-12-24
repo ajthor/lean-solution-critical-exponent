@@ -2,7 +2,7 @@
 
 Problem 6.8 by Leonid S. Zhiteckij
 asks for a triple of update maps and the endpoint of its growth interval.
-The registry supplies `Problem.lean` for ctrl:2612.00003v4.
+The registry supplies `Problem.lean` for ctrl:2612.00003v5.
 
 [Solution.lean](Solution.lean) proves the feasible set is empty and concludes
 `solution : ¬ CTRL0003.Problem`. [SOLUTION.md](SOLUTION.md) explains the counterexample.
