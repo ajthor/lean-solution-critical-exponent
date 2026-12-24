@@ -1,7 +1,7 @@
 ---
 title: The critical exponent is at most 3 when the gain is unknown
 authors: lean-controls contributors
-license: not chosen yet
+license: Apache-2.0
 ai-use: Written with an AI assistant
 steps:
   - CTRL0003.run_toLibrary

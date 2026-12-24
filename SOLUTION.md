@@ -1,7 +1,7 @@
 ---
 title: With zero gain, no adaptive scheme can work
 authors: lean-controls contributors
-license: not chosen yet
+license: Apache-2.0
 ai-use: Written with an AI assistant
 steps:
   - CTRL0003.criticalExponent_eq_bot
